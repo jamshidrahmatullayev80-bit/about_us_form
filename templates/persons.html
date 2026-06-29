@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Persons</title>
+
+
+    <style>
+        a{
+            font-size: 20px;
+            position: relative;
+            top: 20px;
+        }
+    </style>
+
+</head>
+<body>
+
+<h1>Foydalanuvchilar ro'yxati</h1>
+
+<table border="5">
+    <tr>
+        <th>Ism</th>
+        <th>Familiya</th>
+        <th>Email</th>
+        <th>Company</th>
+        <th>Phone</th>
+    </tr>
+
+    {% for person in people %}
+    <tr>
+        <td>{{ person.first_name }}</td>
+        <td>{{ person.last_name }}</td>
+        <td>{{ person.email }}</td>
+        <td>{{ person.company }}</td>
+        <td>{{ person.phone }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+<a href="/">Ortga</a>
+
+</body>
+</html>
